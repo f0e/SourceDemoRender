@@ -9,7 +9,7 @@ where /Q curl || (
 echo Downloading latest SVR
 
 REM This is a special GitHub link that points to the latest release. We always name our releases the same.
-curl -# -O -L https://github.com/crashfort/SourceDemoRender/releases/latest/download/svr.zip
+curl -# -O -L https://github.com/f0e/SourceDemoRender/releases/latest/download/svr.zip
 
 if errorlevel 1 (
     echo There was some error trying to download
