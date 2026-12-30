@@ -1,5 +1,18 @@
 # Source Video Render
-[Download](https://github.com/crashfort/SourceDemoRender/releases)
+
+[Download](https://github.com/f0e/SourceDemoRender/releases)
+
+Fork of [crashfort/SourceDemoRender](https://github.com/crashfort/SourceDemoRender) with a couple of changes:
+
+- Fixes uneven motion blur in D3D9Ex games ([#89](https://github.com/crashfort/SourceDemoRender/issues/89)). Previously, SVR could duplicate or drop frames when recording, which made the final video choppy:
+
+| Uneven blur (old, bugged)                                                              | Even blur (this fork, fixed)                                                       |
+| -------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------- |
+| ![Motion blur with unevenly spaced samples, which looks choppy](docs/blur-uneven.webp) | ![Motion blur with evenly spaced samples, which looks smooth](docs/blur-even.webp) |
+
+- Removes the 1000 fps cap on `video_fps`.
+
+---
 
 [Discord](https://discord.gg/5t8D68c)
 
